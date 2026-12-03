@@ -26,6 +26,8 @@
 #include "fs/Ntfs.h"
 #include "fs/Vfat.h"
 
+#include <algorithm>
+
 #include <android-base/logging.h>
 #include <android-base/properties.h>
 #include <android-base/stringprintf.h>
